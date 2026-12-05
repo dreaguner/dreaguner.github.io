@@ -1,0 +1,20 @@
+@font-face{font-family:PrivacyNoto;src:url('assets/fonts/NotoSansKR.woff2') format('woff2');font-weight:100 900;font-display:swap}
+.privacy-policy{font:400 16px/1.8 PrivacyNoto,system-ui,sans-serif;text-align:start;overflow-wrap:anywhere;color:#fff3d9}
+.privacy-policy h2{font-size:1.45rem;line-height:1.5;margin:0 0 20px;font-weight:700}
+.privacy-policy h3{font-size:1.15rem;line-height:1.5;margin:32px 0 12px;font-weight:700}
+.privacy-policy p{font:inherit;color:inherit;margin:14px 0}
+.privacy-policy a,.privacy-page a{color:#ffda84;text-underline-offset:4px;overflow-wrap:anywhere}
+.privacy-policy a:focus-visible,.privacy-page a:focus-visible{outline:3px solid #ffda84;outline-offset:5px}
+.privacy-policy strong{font-weight:700}
+.privacy-source{display:block;font-size:14px;line-height:1.6;color:#ddcbb4;user-select:text}
+.privacy-languages{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 28px}
+.privacy-languages button,.privacy-languages a{min-height:44px;padding:10px 18px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;font:400 16px/1.5 PrivacyNoto,system-ui,sans-serif}
+.privacy-languages [aria-pressed="true"]{outline:2px solid #ffda84;outline-offset:2px}
+.privacy-dialog .modal-body{overflow-x:hidden;user-select:text}
+.privacy-page{margin:0;background:#251b25;color:#fff3d9;font:400 16px/1.7 PrivacyNoto,system-ui,sans-serif}
+.privacy-page *{box-sizing:border-box}
+.privacy-page main{max-width:800px;margin:0 auto;padding:40px 24px}
+.privacy-page h1{font-size:clamp(1.8rem,7vw,2.6rem);line-height:1.4;margin:12px 0 24px}
+.privacy-brand{font-size:14px;letter-spacing:.08em;color:#dfc9a4}
+.privacy-page .privacy-policy{padding:32px 0;border-top:1px solid #887354;scroll-margin-top:24px}
+.privacy-page footer{border-top:1px solid #887354;padding-top:24px;display:flex;gap:16px;flex-wrap:wrap}
